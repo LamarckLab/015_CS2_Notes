@@ -18,7 +18,7 @@
 | 地图 | 报点图 | 道具瞄点 | 进攻 | 防守 |
 | :---: | :---: | :---: | :---: | :---: |
 | [Dust2](./01_Dust2) | [CN](./01_Dust2/05_dust2_map_CN.jpg) / [EN](./01_Dust2/06_dust2_map_EN.jpg) | [烟](./01_Dust2/Aimpoints/01_dust2_smoke.md) · [闪](./01_Dust2/Aimpoints/02_dust2_flash.md) · [火](./01_Dust2/Aimpoints/03_dust2_fire.md) · [雷](./01_Dust2/Aimpoints/04_dust2_grenade.md) | [A大](./01_Dust2/Tactics/T01_A大进攻.md) · [A小](./01_Dust2/Tactics/T02_A小进攻.md) · [B](./01_Dust2/Tactics/T03_B进攻.md) · [中路](./01_Dust2/Tactics/T04_中路进攻.md) | [A大](./01_Dust2/Tactics/CT01_A大防守.md) · [A小](./01_Dust2/Tactics/CT02_A小防守.md) · [B](./01_Dust2/Tactics/CT03_B回防.md) · [中路](./01_Dust2/Tactics/CT04_中路防守.md) |
-| [Mirage](./02_Mirage) | [CN](./02_Mirage/05_mirage_map_CN.jpg) / [EN](./02_Mirage/06_mirage_map_EN.jpg) | [烟](./02_Mirage/01_mirage_smoke.md) · [闪](./02_Mirage/02_mirage_flash.md) · [火](./02_Mirage/03_mirage_fire.md) · [雷](./02_Mirage/04_mirage_grenade.md) | 🚧 | 🚧 |
+| [Mirage](./02_Mirage) | [CN](./02_Mirage/05_mirage_map_CN.jpg) / [EN](./02_Mirage/06_mirage_map_EN.jpg) | [烟](./02_Mirage/Aimpoints/01_mirage_smoke.md) · [闪](./02_Mirage/Aimpoints/02_mirage_flash.md) · [火](./02_Mirage/Aimpoints/03_mirage_fire.md) · [雷](./02_Mirage/Aimpoints/04_mirage_grenade.md) | 🚧 | 🚧 |
 | [Inferno](./03_Inferno) | [CN](./03_Inferno/05_inferno_map_CN.jpg) / [EN](./03_Inferno/06_inferno_map_EN.jpg) | 🚧 | 🚧 | 🚧 |
 | [Ancient](./04_Ancient) | 🚧 | 🚧 | 🚧 | 🚧 |
 | [Nuke](./05_Nuke) | 🚧 | 🚧 | 🚧 | 🚧 |
