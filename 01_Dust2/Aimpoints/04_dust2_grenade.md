@@ -22,9 +22,9 @@
 
 <a id="G04"></a>
 
-### G04 中门凹槽--A小雷（左键跳投）
-<img src="../Pictures/grenade_pics/dust2_grenade_07.jpg" alt="中门凹槽--A小雷" width="800">
-<img src="../Pictures/grenade_pics/dust2_grenade_08.jpg" alt="中门凹槽--A小雷" width="800">
+### G04 沙地--中门炸烟雷（左键直接投）
+<img src="../Pictures/grenade_pics/dust2_grenade_07.jpg" alt="沙地--中门炸烟雷" width="800">
+<img src="../Pictures/grenade_pics/dust2_grenade_08.jpg" alt="沙地--中门炸烟雷" width="800">
 
 <a id="G05"></a>
 
